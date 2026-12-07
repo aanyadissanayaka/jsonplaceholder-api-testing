@@ -1,0 +1,452 @@
+{
+	"id": "9deefc58-1403-4dd9-819e-d33780911b5b",
+	"name": "JSONPlaceholder API Testing",
+	"timestamp": "2026-12-07T15:06:15.160Z",
+	"collection_id": "60010623-4c192017-1a13-4445-b9c3-a42c6dfcd1bd",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 30,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-07T15:06:04.686Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "85e6df4b-fc0b-4259-a296-c9493512f61b",
+			"name": "API-001 – Retrieve a Single Post",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 1321,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Post ID is correct": true,
+				"Response contains required fields": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Post ID is correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains required fields": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1321
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Post ID is correct": true,
+					"Response contains required fields": true
+				}
+			]
+		},
+		{
+			"id": "dc226092-9103-474c-af01-ea9345c36223",
+			"name": "API-002 – Verify Status Code",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 771,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response status is OK": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response status is OK": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				771
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response status is OK": true
+				}
+			]
+		},
+		{
+			"id": "5d9a627a-2e36-4c7e-b70c-2580e3c19ca7",
+			"name": "API-003 – Create a New Post",
+			"url": "https://jsonplaceholder.typicode.com/posts",
+			"time": 1168,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"New post ID is generated": true,
+				"Response matches request data": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"New post ID is generated": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response matches request data": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1168
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"New post ID is generated": true,
+					"Response matches request data": true
+				}
+			]
+		},
+		{
+			"id": "a772b781-e903-46e0-b75e-7c0020712199",
+			"name": "API-004 – Update an Existing Post",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 1450,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Post ID remains unchanged": true,
+				"Post data is updated correctly": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Post ID remains unchanged": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Post data is updated correctly": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1450
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Post ID remains unchanged": true,
+					"Post data is updated correctly": true
+				}
+			]
+		},
+		{
+			"id": "7612894f-48dd-43be-bb23-ebe11dea16d4",
+			"name": "API-005 – Delete an Existing Post",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 1007,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response body is an empty object": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is an empty object": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1007
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response body is an empty object": true
+				}
+			]
+		},
+		{
+			"id": "ba5e7252-fc57-4b3f-86f8-807a9fda72a2",
+			"name": "API-006 – Retrieve a Non-Existing Post",
+			"url": "https://jsonplaceholder.typicode.com/posts/99999",
+			"time": 939,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404": true,
+				"Response body is an empty object": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is an empty object": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				939
+			],
+			"allTests": [
+				{
+					"Status code is 404": true,
+					"Response body is an empty object": true
+				}
+			]
+		},
+		{
+			"id": "df75d8b7-3130-4543-b48c-fb93996f6914",
+			"name": "API-007 – Retrieve All Posts",
+			"url": "https://jsonplaceholder.typicode.com/posts",
+			"time": 1005,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is a JSON array": true,
+				"Response contains 100 posts": true,
+				"All posts contain required fields": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is a JSON array": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains 100 posts": {
+					"pass": 1,
+					"fail": 0
+				},
+				"All posts contain required fields": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1005
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is a JSON array": true,
+					"Response contains 100 posts": true,
+					"All posts contain required fields": true
+				}
+			]
+		},
+		{
+			"id": "e3084614-ee30-4ce5-85b6-5f05fc84056d",
+			"name": "API-008 – Verify Response Content Type",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 539,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Content-Type header exists": true,
+				"Content-Type is application/json": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type header exists": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Content-Type is application/json": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				539
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Content-Type header exists": true,
+					"Content-Type is application/json": true
+				}
+			]
+		},
+		{
+			"id": "6ed27d54-af9b-45a2-830f-e7a2f0e2d356",
+			"name": "API-009 – Update a Specific Field (PATCH)",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 704,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Title is updated correctly": true,
+				"Post ID remains unchanged": true,
+				"Other fields remain unchanged": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Title is updated correctly": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Post ID remains unchanged": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Other fields remain unchanged": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				704
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Title is updated correctly": true,
+					"Post ID remains unchanged": true,
+					"Other fields remain unchanged": true
+				}
+			]
+		},
+		{
+			"id": "15dbcbe8-e842-4390-a5e6-9a72b0f24ef8",
+			"name": "API-010 – Validate JSON Response Fields",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 581,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response contains all required fields": true,
+				"Response fields have correct data types": true,
+				"Title and body are not empty": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains all required fields": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response fields have correct data types": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Title and body are not empty": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				581
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response contains all required fields": true,
+					"Response fields have correct data types": true,
+					"Title and body are not empty": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 9485,
+	"collection": {
+		"requests": [
+			{
+				"id": "85e6df4b-fc0b-4259-a296-c9493512f61b",
+				"method": "GET"
+			},
+			{
+				"id": "dc226092-9103-474c-af01-ea9345c36223",
+				"method": "GET"
+			},
+			{
+				"id": "5d9a627a-2e36-4c7e-b70c-2580e3c19ca7",
+				"method": "POST"
+			},
+			{
+				"id": "a772b781-e903-46e0-b75e-7c0020712199",
+				"method": "PUT"
+			},
+			{
+				"id": "7612894f-48dd-43be-bb23-ebe11dea16d4",
+				"method": "DELETE"
+			},
+			{
+				"id": "ba5e7252-fc57-4b3f-86f8-807a9fda72a2",
+				"method": "GET"
+			},
+			{
+				"id": "df75d8b7-3130-4543-b48c-fb93996f6914",
+				"method": "GET"
+			},
+			{
+				"id": "e3084614-ee30-4ce5-85b6-5f05fc84056d",
+				"method": "GET"
+			},
+			{
+				"id": "6ed27d54-af9b-45a2-830f-e7a2f0e2d356",
+				"method": "PATCH"
+			},
+			{
+				"id": "15dbcbe8-e842-4390-a5e6-9a72b0f24ef8",
+				"method": "GET"
+			}
+		]
+	}
+}
